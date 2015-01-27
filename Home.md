@@ -1,1 +1,1 @@
-Welcome to the astronomia wiki!
+![](/home/martins/Desktop)Welcome to the astronomia wiki!
